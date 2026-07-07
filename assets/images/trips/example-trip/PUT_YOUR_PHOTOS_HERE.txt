@@ -1,0 +1,10 @@
+This folder is for one trip's photos ("example-trip").
+
+- cover.jpg   -> the main photo shown on the trip card and trip page header
+- photo1.jpg, photo2.jpg, photo3.jpg (etc.) -> the trip's photo gallery
+
+For every NEW trip:
+1. Duplicate this whole folder: assets/images/trips/example-trip
+2. Rename the copy to your new trip's slug, e.g. assets/images/trips/rome-2019
+3. Put that trip's photos inside it
+4. Add a matching entry in js/data.js (there's a commented template to copy)

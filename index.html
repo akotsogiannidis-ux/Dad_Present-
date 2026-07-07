@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday, Dad</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="particle-canvas"></canvas>
+
+  <nav class="site-nav">
+    <div class="brand">FOR <span data-dad-name>DAD</span></div>
+    <div class="nav-links">
+      <a href="#letter">Letter</a>
+      <a href="#story">Our Story</a>
+      <a href="#memories">Memories</a>
+      <a href="#trips">Adventures</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-photo-wrap">
+      <img id="hero-photo" src="" alt="Dad and me">
+    </div>
+    <h1 id="hero-title"></h1>
+    <p class="subtitle" id="hero-subtitle"></p>
+    <div id="countdown-root"></div>
+  </section>
+
+  <section id="letter">
+    <div class="container">
+      <h2 class="section-title">A Letter For You</h2>
+      <div class="glass-card letter" id="love-letter"></div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <h2 class="section-title">Our Story</h2>
+      <div id="our-story" class="section-intro" style="max-width:820px;"></div>
+    </div>
+  </section>
+
+  <section id="memories">
+    <div class="container">
+      <h2 class="section-title">Memories</h2>
+      <p class="section-intro">A few of my favorite moments with you.</p>
+      <div class="memories-grid" id="memories-grid"></div>
+    </div>
+  </section>
+
+  <section id="trips">
+    <div class="container">
+      <h2 class="section-title">Our Adventures Together</h2>
+      <p class="section-intro">Every trip we've taken together, one by one.</p>
+      <div class="trips-grid" id="trips-grid"></div>
+    </div>
+  </section>
+
+  <footer>
+    Made with <span class="heart">&#9829;</span> for <span data-dad-name>Dad</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="close-btn" onclick="closeLightbox()">&times;</span>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

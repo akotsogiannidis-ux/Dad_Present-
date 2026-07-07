@@ -1,0 +1,12 @@
+Put your homepage photos in this folder:
+
+- hero-placeholder.jpg        -> the big circular photo of you and Dad at the top of the homepage
+- memory-placeholder-1.jpg    -> a favorite memory photo
+- memory-placeholder-2.jpg    -> a favorite memory photo
+- memory-placeholder-3.jpg    -> a favorite memory photo
+
+You can add more memory photos too — just add more entries to the
+MEMORIES array in js/content.js with the matching filename and caption.
+
+Tip: rename your actual photo files to match the names above,
+or edit the filenames inside js/content.js to match your photos instead.
