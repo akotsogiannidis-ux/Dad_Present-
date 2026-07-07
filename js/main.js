@@ -23,7 +23,12 @@
   function renderHomepage() {
     // Hero
     const heroPhoto = document.getElementById("hero-photo");
-    if (heroPhoto) heroPhoto.src = HERO_PHOTO;
+    if (heroPhoto) {
+      heroPhoto.src = HERO_PHOTO;
+      heroPhoto.onerror = () => {
+        heroPhoto.closest(".hero-photo-wrap").style.display = "none";
+      };
+    }
 
     const heroTitle = document.getElementById("hero-title");
     if (heroTitle) heroTitle.textContent = HERO_TITLE;
@@ -63,7 +68,7 @@
       tripsEl.innerHTML = TRIPS.map(
         (t) => `
         <a class="trip-card" href="trip.html?trip=${encodeURIComponent(t.slug)}">
-          <div class="thumb"><img src="${t.cover}" alt="${t.name}" loading="lazy"></div>
+          <div class="thumb"><img src="${t.cover}" alt="${t.name}" loading="lazy" onerror="this.style.opacity=0.15"></div>
           <div class="info">
             <h3>${t.name}</h3>
             <div class="meta">${t.location} · ${t.dates}</div>
